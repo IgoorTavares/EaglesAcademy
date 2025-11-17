@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js"></script>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área do Aluno - Eagles Labz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="trilha-body">
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo-area">
+        <div class="logo-mark">E</div>
+        <div class="logo-text">
+          <span>Eagles Labz</span>
+          <small>Academy</small>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#estudantes">estudantes</a>
+        <a href="index.html#ferramentas">ferramentas</a>
+        <a href="trilha.html" target="_blank">trilha</a>
+        <a href="afiliados.html">afilie-se</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="btn-secondary btn-small" onclick="logout()">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="trilha-intro-section">
+      <div class="trilha-intro-container">
+        <h1 class="trilha-intro-title">
+          Olá, bem-vindo à sua área exclusiva
+        </h1>
+        <p class="trilha-intro-subtitle">
+          Aqui você acessa seus cursos, trilhas e conteúdos da Eagles Labz.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Firebase + Auth -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="auth.js"></script>
+
+  <script>
+    // protege essa página (se não estiver logado, manda pro login)
+    protectPage();
+  </script>
+</body>
+</html>

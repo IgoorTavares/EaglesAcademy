@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Eagles Labz Academy</title>
+  <link rel="stylesheet" href="style.css" />
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eagles Labz</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" href="IMAGENS/FAVICON.jpg" type="image/png" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+</head>
+    <!-- CHATBOT WHATSAPP -->
+    <div class="chatbot-floating">
+
+      <button class="chatbot-toggle" aria-label="Abrir chat">💬</button>
+
+      <div class="chatbot-window">
+        <div class="chatbot-header">
+          <div class="chatbot-avatar">E</div>
+          <div>
+            <strong>Eagles Labz Agency</strong>
+            <p>Online agora 👋</p>
+          </div>
+        </div>
+
+        <div class="chatbot-body">
+          <p class="chatbot-greeting">
+            Fala, tudo bem? <br>
+            Escolha uma opção ou clique em <strong>Falar no WhatsApp</strong>.
+          </p>
+
+          <div class="chatbot-quick-options">
+            <button data-msg="Olá! Quero saber mais sobre criação de identidade visual.">Identidade Visual & Marca</button>
+            <button data-msg="Olá! Tenho interesse em mentoria com a Eagles Labz.">Mentorias & Consultorias</button>
+            <button data-msg="Olá! Quero saber mais sobre gestão de redes sociais e marketing.">Marketing & Social Media</button>
+            <button data-msg="Olá! Quero um orçamento completo com vocês.">Orçamento Completo</button>
+          </div>
+        </div>
+
+        <div class="chatbot-footer">
+          <button class="chatbot-main-cta">Falar no WhatsApp</button>
+        </div>
+      </div>
+
+    </div>
+<!-- POPUP DE BOAS-VINDAS / TRILHA -->
+<div id="popup-trilha" class="popup-overlay">
+  <div class="popup-content">
+    
+    <h2>Trilha do sucesso</h2>
+    <p>Descubra as habilidades digitais que mais combinam com seu perfil e acompanhe seu progresso rumo aos seus objetivos!</p>
+
+  <button class="popup-btn-primary" id="btn-ir-trilha">Escolher minha trilha</button>
+    <button class="popup-btn-secundario" id="fechar-popup">Escolher depois</button>
+
+  </div>
+</div>
+
+<body>
+  <!-- HEADER -->
+ <header class="header">
+  <div class="container nav">
+
+    <!-- LOGO -->
+    <a href="index.html" class="logo-area">
+      <div class="logo-mark">
+        <img src="IMAGENS/LOGO EAGLES.png" alt="Logo" class="logo-icon">
+      </div>
+      <div class="logo-text">
+        <span>Eagles Labz</span>
+        <small>Academy</small>
+      </div>
+    </a>
+
+    <!-- MENU -->
+    <nav class="nav-links">
+
+      <!-- CATEGORIAS DROPDOWN -->
+      <div class="nav-item dropdown">
+        <button class="dropdown-toggle" id="categories-toggle">
+          categorias <span class="caret">▾</span>
+        </button>
+
+        <div class="dropdown-menu" id="categories-menu">
+          <a href="#">Designer</a>
+          <a href="#">Edição</a>
+          <a href="#">Filmagem</a>
+          <a href="#">Marketing Digital</a>
+          <a href="#">Administração</a>
+        </div>
+      </div>
+
+      <a href="#estudantes">estudantes</a>
+      <a href="#ferramentas">ferramentas</a>
+      <a href="trilha.html">trilha</a>
+      <a href="https://forms.gle/kj9itKYp2RDTcqHu7" target="_blank">seja instrutor</a>
+      <a href="afiliados.html">afilie-se</a>
+
+    </nav>
+
+    <!-- DIREITA -->
+    <div class="nav-right">
+      <button class="icon-button">🔍</button>
+      <a href="login.html" class="btn-primary btn-small">entrar</a>
+    </div>
+
+  </div>
+</header>
+
+
+  <main>
+    <!-- HERO PRINCIPAL -->
+    <section id="inicio" class="hero hero-eagles">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">ONLINE LEARNING PLATFORM</p>
+          <h1>
+            Bem-vindo à <span>Eagles Labz</span> Academy
+          </h1>
+          <p class="hero-description">
+            Aprenda com os melhores especialistas em Filmagens, Edição,
+            Marketing Digital, Copywriting, Inteligência Artificial e muito mais.
+          </p>
+
+          <button class="btn-primary hero-cta">Comece Agora</button>
+        </div>
+
+        <div class="hero-banner">
+          <div class="hero-banner-head">
+            <div class="hero-logo-circle">E</div>
+            <div>
+              <p class="hero-banner-sub">EAGLES LABZ</p>
+              <p class="hero-banner-title">ACADEMY</p>
+            </div>
+          </div>
+
+          <h2 class="hero-banner-big">PLATAFORMA DE<br />APRENDIZADO<br />ONLINE</h2>
+
+          <p class="hero-banner-text">
+            CURSOS<br />
+            Design Profissional e Inspirador
+          </p>
+
+          <button class="btn-secondary hero-banner-btn">
+            CONHEÇA NOSSOS CURSOS JÁ
+          </button>
+        </div>
+      </div>
+    </section>
+    
+
+    <!-- NOVOS CURSOS / CARROSSEL -->
+    <section id="novos-cursos" class="section section-courses">
+      <div class="container">
+        <h2 class="section-title">Novos Cursos</h2>
+        <p class="section-subtitle">
+          Conteúdo atualizado e relevante para seu crescimento.
+        </p>
+
+        <div class="carousel-wrapper">
+          <button class="carousel-btn prev" data-carousel="prev">‹</button>
+
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track" id="courses-track">
+              <!-- Cards são criados via script.js -->
+            </div>
+          </div>
+
+          <button class="carousel-btn next" data-carousel="next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+  <div class="promo-banner-content">
+    <div class="promo-text">
+      <h2>EAGLES LABZ</h2>
+      <p>Transforme sua marca em uma máquina de vendas.<br>
+      Design • Marketing • Identidade Visual • Estratégia Digital.</p>
+      <p class="promo-highlight">Mentorias e serviços profissionais para quem quer crescer de verdade.</p>
+    </div>
+
+    <a 
+      href="https://wa.me/5511913100819?text=Olá,+quero+saber+mais+sobre+mentorias+e+serviços+da+Eagles+Labz!"
+      class="promo-cta"
+      target="_blank"
+    >
+      ENTRE EM CONTATO
+    </a>
+  </div>
+</section>
+
+
+    <!-- PÁGINA 3 – CONTEÚDO GRATUITO -->
+    <section id="conteudo-gratuito" class="section free-content-section">
+      <div class="container">
+        <h2 class="section-title">cursos</h2>
+        <p class="section-subtitle">Tenha alguns minutos de aula gratuita</p>
+
+        <div class="free-grid">
+          <article class="free-card">
+            <img src="IMAGENS/MARKETING DE AFILIADOS.jpg" alt="Produção de vídeos" class="free-thumb" />
+            <h3 class="free-title">Marketing para afiliados</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/COPY BASIC.jpg" alt="Copywriting para vendas" class="free-thumb" />
+            <h3 class="free-title">Copywriting Básico para Iniciantes</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/DESIGNER GRAFICO.jpg" alt="Design gráfico" class="free-thumb" />
+            <h3 class="free-title">Design Gráfico – Primeiros Passos</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/INTELIGENCIA ARTIFICIAL.jpg" alt="Inteligência artificial" class="free-thumb" />
+            <h3 class="free-title">IA para Criadores de Conteúdo</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 4 – CONTEÚDO GRATUITO (VERSÃO 2) -->
+    <section id="conteudo-gratuito-2" class="section free-content-section">
+      <div class="container">
+        <h2 class="section-title">Cursos</h2>
+        <p class="section-subtitle">Tenha alguns minutos de aula gratuita</p>
+
+        <div class="free-grid">
+          <article class="free-card">
+            <img src="IMAGENS/gestão de redes.jpg" alt="Produção de vídeos" class="free-thumb" />
+            <h3 class="free-title">Gestão de Redes Sociais</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/trafego pago.jpg" alt="Copywriting para vendas" class="free-thumb" />
+            <h3 class="free-title">Tráfego Pago</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/branding.jpg" alt="Design gráfico" class="free-thumb" />
+            <h3 class="free-title">Branding e identidade visual.</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+
+          <article class="free-card">
+            <img src="IMAGENS/edição de fotos.jpg" alt="Inteligência artificial" class="free-thumb" />
+            <h3 class="free-title">edição de fotos e videos</h3>
+            <button class="btn-primary free-btn">Comprar esse curso</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 5 – E-BOOKS -->
+    <section id="ebooks" class="section section-ebooks">
+  <div class="container">
+    <h2 class="section-title">E-books</h2>
+    <p class="section-subtitle">Material exclusivo para download</p>
+
+    <div class="ebooks-grid">
+      <!-- E-book 1 -->
+      <article class="ebook-card">
+        <h3 class="ebook-label">E-book produção de vídeos</h3>
+        <p class="ebook-name">Guia Completo de Produção de Vídeos</p>
+        <a href="ebook-producao-videos.html" class="ebook-btn">Download</a>
+      </article>
+
+      <!-- E-book 2 -->
+      <article class="ebook-card">
+        <h3 class="ebook-label">E-book copywriting</h3>
+        <p class="ebook-name">Copywriting que Vende</p>
+        <a href="ebook-copywriting.html" class="ebook-btn">Download</a>
+      </article>
+
+      <!-- E-book 3 -->
+      <article class="ebook-card">
+        <h3 class="ebook-label">E-book design gráfico</h3>
+        <p class="ebook-name">Design Gráfico Profissional</p>
+        <a href="ebook-design-grafico.html" class="ebook-btn">Download</a>
+      </article>
+
+      <!-- E-book 4 -->
+      <article class="ebook-card">
+        <h3 class="ebook-label">E-book IA</h3>
+        <p class="ebook-name">IA para Marketing Digital</p>
+        <a href="ebook-ia-marketing.html" class="ebook-btn">Download</a>
+      </article>
+    </div>
+    <div class="biblioteca-container">
+  <a href="biblioteca.html" class="biblioteca-btn">
+    Biblioteca completa
+  </a>
+</div>
+
+  </div>
+
+</section>
+
+
+        <section class="promo-banner">
+  <div class="promo-banner-content">
+    <div class="promo-text">
+      <h2>EAGLES LABZ</h2>
+      <p>Transforme sua marca em uma máquina de vendas.<br>
+      Design • Marketing • Identidade Visual • Estratégia Digital.</p>
+      <p class="promo-highlight">Mentorias e serviços profissionais para quem quer crescer de verdade.</p>
+    </div>
+
+    <a 
+      href="https://wa.me/5511913100819?text=Olá,+quero+saber+mais+sobre+mentorias+e+serviços+da+Eagles+Labz!"
+      class="promo-cta"
+      target="_blank"
+    >
+      ENTRE EM CONTATO
+    </a>
+  </div>
+</section>
+
+    <!-- PÁGINA 6 – INSTRUTORES -->
+    <section id="instrutores" class="section instructors-section">
+      <div class="container">
+        <h2 class="section-title instructors-title">
+          Aprenda com quem <span>entende</span> do assunto
+        </h2>
+        <p class="section-subtitle instructors-subtitle">
+          Especialistas em suas áreas produzindo conteúdo relevante
+        </p>
+
+        <div class="instructors-grid">
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-1"></div>
+            <h3 class="instructor-name">Ryan Oliveira</h3>
+            <p class="instructor-role">Dados</p>
+          </article>
+
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-2"></div>
+            <h3 class="instructor-name">Igor Tavares</h3>
+            <p class="instructor-role">Edição</p>
+          </article>
+
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-3"></div>
+            <h3 class="instructor-name">Igor Tavares</h3>
+            <p class="instructor-role">Marketing Digital</p>
+          </article>
+
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-4"></div>
+            <h3 class="instructor-name">Igor Tavares</h3>
+            <p class="instructor-role">Copy</p>
+          </article>
+
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-5"></div>
+            <h3 class="instructor-name">Igor Tavares</h3>
+            <p class="instructor-role">Inteligência Artificial</p>
+          </article>
+
+          <article class="instructor-card">
+            <div class="instructor-avatar avatar-6"></div>
+            <h3 class="instructor-name">Igor Tavares</h3>
+            <p class="instructor-role">Documentos e Planilhas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 7 – CTA FINAL -->
+    <section class="section cta-section">
+      <div class="container cta-inner">
+        <h2>
+          Que tal adquirir o <span>conhecimento</span> para<br />
+          alcançar seus objetivos?
+        </h2>
+        <button class="btn-primary cta-btn">Se Inscrever no Curso</button>
+      </div>
+    </section>
+
+    <!-- SEÇÕES VAZIAS PRA ANCORAR O MENU (PODE PREENCHER DEPOIS) -->
+    <section id="categorias"></section>
+    <!-- PÁGINA – DEPOIMENTOS DOS ESTUDANTES -->
+<section id="estudantes" class="section students-section">
+  <div class="container">
+    <h2 class="section-title students-title">
+      O que nossos <span>alunos</span> dizem
+    </h2>
+    <p class="section-subtitle students-subtitle">
+      Confira os depoimentos de mais de 25 alunos que já fizeram nossos cursos e transformaram as suas carreiras.
+    </p>
+
+    <div class="students-grid">
+
+      <!-- 1 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s1"></div>
+          <div>
+            <p class="student-name">Marina Silva</p>
+            <p class="student-area">Produção de Vídeos para Redes Sociais</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Não imaginava que conseguiria produzir vídeos tão profissionais para minha marca. Recomendo demais!”
+        </p>
+      </article>
+
+      <!-- 2 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s2"></div>
+          <div>
+            <p class="student-name">Carlos Mendes</p>
+            <p class="student-area">Copywriting para Vendas</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Depois do curso as minhas campanhas começaram a vender muito mais com o mesmo investimento.”
+        </p>
+      </article>
+
+      <!-- 3 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s3"></div>
+          <div>
+            <p class="student-name">Juliana Costa</p>
+            <p class="student-area">Design Gráfico para Marketing Digital</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Meu portfólio deu um salto de qualidade. Já fechei vários clientes novos depois do curso.”
+        </p>
+      </article>
+
+      <!-- 4 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s4"></div>
+          <div>
+            <p class="student-name">Pedro Santos</p>
+            <p class="student-area">Storytelling em Vídeo</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Aprendi a criar roteiros que prendem a atenção até o final. Meus vídeos estão com muito mais retenção.”
+        </p>
+      </article>
+
+      <!-- 5 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s5"></div>
+          <div>
+            <p class="student-name">Fernanda Rocha</p>
+            <p class="student-area">Social Media Design</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Os templates, dicas e atalhos de design aceleraram demais minha rotina com clientes.”
+        </p>
+      </article>
+
+      <!-- 6 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s6"></div>
+          <div>
+            <p class="student-name">Rafael Araújo</p>
+            <p class="student-area">Funis de Vendas e E-mail Marketing</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Montei meu primeiro funil completo e já estou tendo retorno recorrente com a lista de e-mails.”
+        </p>
+      </article>
+
+      <!-- 7 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s7"></div>
+          <div>
+            <p class="student-name">Bruna Ferreira</p>
+            <p class="student-area">Copywriting para Vendas</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Os gatilhos mentais e estruturas de texto mudaram meu jeito de escrever posts e anúncios.”
+        </p>
+      </article>
+
+      <!-- 8 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s8"></div>
+          <div>
+            <p class="student-name">Ricardo Medeiros</p>
+            <p class="student-area">Edição de Vídeo Profissional</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “As aulas de ritmo, corte e correção de cor deixaram meus vídeos com cara de produtora.”
+        </p>
+      </article>
+
+      <!-- 9 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s9"></div>
+          <div>
+            <p class="student-name">Camila Souza</p>
+            <p class="student-area">Marketing Digital</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Consegui clareza de estratégia. Hoje sei exatamente o que postar e como medir os resultados.”
+        </p>
+      </article>
+
+      <!-- 10 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s10"></div>
+          <div>
+            <p class="student-name">Gabriel Nunes</p>
+            <p class="student-area">Inteligência Artificial</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Uso IA no dia a dia pra roteiros, artes e automações. Economia de tempo absurda.”
+        </p>
+      </article>
+
+      <!-- 11 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s11"></div>
+          <div>
+            <p class="student-name">Isabela Pontes</p>
+            <p class="student-area">Neuromarketing</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Agora entendo muito melhor o comportamento do público e consigo criar campanhas mais certeiras.”
+        </p>
+      </article>
+
+      <!-- 12 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s12"></div>
+          <div>
+            <p class="student-name">Mateus Costa</p>
+            <p class="student-area">UX/UI Design</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Consegui montar meu primeiro case completo de aplicativo e usei no meu portfólio.”
+        </p>
+      </article>
+
+      <!-- 13 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s13"></div>
+          <div>
+            <p class="student-name">Stephanie Dias</p>
+            <p class="student-area">Produção de Vídeos</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Do zero à gravação com segurança em poucas semanas. Curso direto ao ponto.”
+        </p>
+      </article>
+
+      <!-- 14 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s14"></div>
+          <div>
+            <p class="student-name">Felipe Barbosa</p>
+            <p class="student-area">Social Media Design</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Visual das minhas artes mudou totalmente. Cliente elogiou logo na primeira semana.”
+        </p>
+      </article>
+
+      <!-- 15 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s15"></div>
+          <div>
+            <p class="student-name">Larissa Teixeira</p>
+            <p class="student-area">Branding e Identidade Visual</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “O módulo de posicionamento e construção de marca valeu o curso inteiro.”
+        </p>
+      </article>
+
+      <!-- 16 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s16"></div>
+          <div>
+            <p class="student-name">Thiago Ribeiro</p>
+            <p class="student-area">Edição de Vídeo Profissional</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Já consegui aumentar o valor dos meus serviços como editor depois do curso.”
+        </p>
+      </article>
+
+      <!-- 17 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s17"></div>
+          <div>
+            <p class="student-name">Karina Campos</p>
+            <p class="student-area">Copywriting para Vendas</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Aprendi a escrever páginas de venda muito mais persuasivas e organizadas.”
+        </p>
+      </article>
+
+      <!-- 18 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s18"></div>
+          <div>
+            <p class="student-name">Vinícius Lopes</p>
+            <p class="student-area">Afiliado – Curso</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Comecei como afiliado sem saber nada, hoje faço vendas todos os meses.”
+        </p>
+      </article>
+
+      <!-- 19 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s19"></div>
+          <div>
+            <p class="student-name">Daniela Monteiro</p>
+            <p class="student-area">E-mail Marketing</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Aprendi a construir sequência de e-mails que realmente são abertas e clicadas.”
+        </p>
+      </article>
+
+      <!-- 20 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s20"></div>
+          <div>
+            <p class="student-name">Gustavo Pereira</p>
+            <p class="student-area">Funis de Vendas</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Organizei toda minha jornada de venda com ajuda dos mapas e modelos do curso.”
+        </p>
+      </article>
+
+      <!-- 21 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s21"></div>
+          <div>
+            <p class="student-name">Karine Rocha</p>
+            <p class="student-area">Design Gráfico</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Antes eu só copiava referência. Agora eu entendo o porquê de cada escolha de design.”
+        </p>
+      </article>
+
+      <!-- 22 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s22"></div>
+          <div>
+            <p class="student-name">André Carvalho</p>
+            <p class="student-area">Produção de Vídeos</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★☆</p>
+        <p class="student-comment">
+          “Os exercícios práticos me deram confiança pra assumir projetos maiores.”
+        </p>
+      </article>
+
+      <!-- 23 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s23"></div>
+          <div>
+            <p class="student-name">Luana Ribeiro</p>
+            <p class="student-area">Social Media Design</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Consegui padronizar todo o feed de um cliente e ele amou o resultado.”
+        </p>
+      </article>
+
+      <!-- 24 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s24"></div>
+          <div>
+            <p class="student-name">Henrique Lima</p>
+            <p class="student-area">Marketing Digital</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Hoje entendo o funil inteiro: tráfego, conteúdo, oferta e retenção.”
+        </p>
+      </article>
+
+      <!-- 25 -->
+      <article class="student-card">
+        <div class="student-header">
+          <div class="student-avatar avatar-s25"></div>
+          <div>
+            <p class="student-name">Ana Beatriz</p>
+            <p class="student-area">Inteligência Artificial</p>
+          </div>
+        </div>
+        <p class="student-rating">★★★★★</p>
+        <p class="student-comment">
+          “Uso IA em todos os projetos de conteúdo e consegui dobrar minha produtividade.”
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+</footer>
+<!-- ========================================= -->
+<!-- SEÇÃO ASSETS & INFOPRODUTOS -->
+<!-- ========================================= -->
+
+<section class="assets-section">
+  <div class="container">
+    <h2 class="assets-title">Assets & Infoprodutos</h2>
+
+    <div class="carousel-wrapper">
+      <!-- seta ESQUERDA -->
+      <button class="carousel-btn" id="assets-prev">‹</button>
+
+      <div class="carousel-track-wrapper">
+        <div class="carousel-track" id="assets-track">
+
+          <!-- CARD 1 -->
+          <div class="course-card">
+            <h3>Pack Canva Plus</h3>
+            <p>Modelos premium para acelerar sua criação.</p>
+            <span class="price">R$ 20</span>
+            <a href="#" class="btn-buy">Comprar</a>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="course-card">
+            <h3>Pack Canva Artes Editáveis</h3>
+            <p>100% editável no Canva — artes profissionais.</p>
+            <span class="price">R$ 25</span>
+            <a href="#" class="btn-buy">Comprar</a>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="course-card">
+            <h3>Premium Pack PSDs - Básico</h3>
+            <p>Mockups e artes PSD de alta qualidade.</p>
+            <span class="price">R$ 25</span>
+            <a href="#" class="btn-buy">Comprar</a>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="course-card">
+            <h3>Pack de Fontes</h3>
+            <p>Fontes exclusivas para qualquer projeto.</p>
+            <span class="price">R$ 5</span>
+            <a href="#" class="btn-buy">Comprar</a>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="course-card">
+            <h3>Ferramentas de Edição (Foto e Vídeo)</h3>
+            <p>Kits de color grading, LUTs e presets.</p>
+            <span class="price">R$ 15</span>
+            <a href="#" class="btn-buy">Comprar</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- seta DIREITA -->
+      <button class="carousel-btn" id="assets-next">›</button>
+    </div>
+  </div>
+</section>
+
+
+    <section id="ferramentas"></section>
+    <section id="trilha"></section>
+    <section id="seja-instrutor"></section>
+    <section id="afilie-se"></section>
+  </main>
+
+  <!-- RODAPÉ BRANCO IGUAL À PRINT -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-col footer-brand">
+        <div class="footer-logo-box">
+          <!-- Se tiver logo em PNG, troca esse texto por <img src="IMG/logo-eagles.png" /> -->
+          <span class="footer-logo-mark">E</span>
+          <span class="footer-logo-text">Eagles Labz<br />Academy</span>
+        </div>
+        <p class="footer-brand-text">
+          Conhecimento para conquistar seus objetivos. Aprenda com os melhores especialistas
+          em suas áreas.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Links Rápidos</h3>
+        <ul class="footer-list">
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#estudantes">Estudantes</a></li>
+          <li><a href="#ferramentas">Ferramentas</a></li>
+          <li><a href="#trilha">Trilha</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-title">Para Você</h3>
+        <ul class="footer-list">
+          <li><a href="#seja-instrutor">Seja instrutor</a></li>
+          <li><a href="#afilie-se">Afilie-se</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li>
+  <a href="mailto:eagleslab4@gmail.com">
+    <i class="fa fa-envelope"></i> eagleslab4@gmail.com
+  </a>
+</li>
+
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="footer-copy">
+        © 2025 Eagles Labz Academy. Todos os direitos reservados.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+
+    <div class="footer-social">
+      <a href="#" class="social-circle">f</a>
+      <a href="#" class="social-circle">in</a>
+      <a href="#" class="social-circle">ig</a>
+    </div>
+
+  <script src="script.js"></script>
+
+  <!-- BOTÃO FIXO DO WHATSAPP -->
+<a href="https://wa.me/5511913100819 
+   class="whatsapp-button" 
+   target="_blank" 
+   aria-label="WhatsApp">
+    <img src="IMG/whatsapp.png" alt="WhatsApp" />
+</a>
+<script>
+  const CHATBOT_WHATSAPP_NUMBER = "5511913100819"; 
+  const CHATBOT_DEFAULT_MESSAGE = "Olá! Vim pelo site Eagles Labz e quero falar com a agência.";
+
+  function openWhatsApp(message) {
+    const text = encodeURIComponent(message || CHATBOT_DEFAULT_MESSAGE);
+    const url = `https://wa.me/${CHATBOT_WHATSAPP_NUMBER}?text=${text}`;
+    window.open(url, "_blank");
+  }
+
+  const chatbotRoot = document.querySelector(".chatbot-floating");
+  const toggleBtn = document.querySelector(".chatbot-toggle");
+  const mainCtaBtn = document.querySelector(".chatbot-main-cta");
+  const quickButtons = document.querySelectorAll(".chatbot-quick-options button");
+
+  toggleBtn.addEventListener("click", () => {
+    chatbotRoot.classList.toggle("open");
+  });
+
+  mainCtaBtn.addEventListener("click", () => {
+    openWhatsApp(CHATBOT_DEFAULT_MESSAGE);
+  });
+
+  quickButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const msg = btn.getAttribute("data-msg") || CHATBOT_DEFAULT_MESSAGE;
+      openWhatsApp(msg);
+    });
+  });
+</script>
+
+</body>
+</html>

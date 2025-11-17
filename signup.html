@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js"></script>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criar conta - Eagles Labz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="trilha-body">
+
+  <!-- (opcional) pode copiar seu header aqui em cima -->
+
+  <main>
+    <section class="trilha-intro-section">
+      <div class="trilha-intro-container">
+        <h1 class="trilha-intro-title" style="text-align:center;">
+          Criar sua conta<br />
+          <span>e entrar para a Eagles Labz</span>
+        </h1>
+
+        <form onsubmit="signup(event)" style="max-width:380px;margin:2rem auto 0;">
+          <div style="display:flex;flex-direction:column;gap:0.8rem;">
+            <input
+              id="signup-email"
+              type="email"
+              placeholder="Seu e-mail"
+              required
+              style="padding:0.75rem 1rem;border-radius:999px;border:1px solid #111827;background:#020617;color:#f9fafb;"
+            />
+            <input
+              id="signup-password"
+              type="password"
+              placeholder="Crie uma senha"
+              required
+              style="padding:0.75rem 1rem;border-radius:999px;border:1px solid #111827;background:#020617;color:#f9fafb;"
+            />
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">
+              Criar conta
+            </button>
+            <p style="font-size:0.85rem;color:#9ca3af;text-align:center;margin-top:0.5rem;">
+              Já tem uma conta? <a href="login.html">Entrar</a>
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Firebase + Auth (sempre nessa ordem) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>
